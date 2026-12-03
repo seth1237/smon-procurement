@@ -12,7 +12,6 @@ export const site = {
   phoneAlt: "+254 793 961511",
   email: "info@smonprocurement.co.ke",
   whatsapp: "https://wa.me/254759433906",
-  address: "[OFFICE ADDRESS], Kenya",
 };
 
 export const nav = [

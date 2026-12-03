@@ -342,8 +342,6 @@ export function HomeRfqSection() {
               <a href={`mailto:${site.email}`} className="text-white">
                 {site.email}
               </a>
-              <br />
-              {site.address}
             </p>
             <img
               src="/illustrations/boxes.svg"

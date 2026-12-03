@@ -58,8 +58,6 @@ export function Footer() {
             <a href={`mailto:${site.email}`} className="text-white">
               {site.email}
             </a>
-            <br />
-            {site.address}
           </p>
         </div>
       </div>
@@ -75,8 +73,6 @@ export function Footer() {
           <a href={`mailto:${site.email}`} className="text-white">
             {site.email}
           </a>
-          <br />
-          {site.address}
         </p>
       </div>
 
