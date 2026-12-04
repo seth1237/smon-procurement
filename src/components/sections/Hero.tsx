@@ -15,8 +15,8 @@ export function Hero() {
           <div className="accent-bar" />
           <p className="max-w-[480px] text-base text-[#E3ECF1] md:text-lg">{site.description}</p>
           <img
-            src="/illustrations/yard.svg"
-            alt="Illustration of a supply yard with warehouse, containers, delivery truck and palletised goods"
+            src="/illustrations/logistics_warehouse_animated.svg"
+            alt="Animated illustration of a warehouse, forklift and delivery truck"
             className="block h-auto w-full md:hidden"
           />
           <div className="flex flex-col gap-3 md:flex-row md:flex-wrap">
@@ -36,8 +36,8 @@ export function Hero() {
         </Reveal>
         <Reveal delay={140} className="hidden min-w-0 flex-[1_1_540px] md:block">
           <img
-            src="/illustrations/yard.svg"
-            alt="Illustration of a supply yard with warehouse, containers, delivery truck and palletised goods"
+            src="/illustrations/logistics_warehouse_animated.svg"
+            alt="Animated illustration of a warehouse, forklift and delivery truck"
             className="block h-auto w-full"
           />
         </Reveal>
