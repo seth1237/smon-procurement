@@ -25,19 +25,19 @@ export const quickActions = [
   {
     title: "Request a quote",
     body: "Send us your list or specification",
-    href: "/#contact",
+    href: "/?intent=quote#contact",
     cta: "Start →",
   },
   {
     title: "Outsource buying",
     body: "Let us run your procurement desk",
-    href: "/services#outsourced-procurement",
-    cta: "Learn how →",
+    href: "/?intent=outsource#contact",
+    cta: "Start →",
   },
   {
     title: "Become a supplier",
     body: "Register your interest in working with us",
-    href: "/#contact",
+    href: "/?intent=supplier#contact",
     cta: "Apply →",
   },
 ];

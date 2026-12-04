@@ -15,8 +15,8 @@ export function Logo({ variant = "dark", className }: Props) {
       <Image
         src={light ? "/brand/logo-light.png" : "/brand/logo-lockup.png"}
         alt="smon Procurement"
-        width={1200}
-        height={308}
+        width={300}
+        height={100}
         className={clsx("block h-auto", className)}
         priority={!light}
       />

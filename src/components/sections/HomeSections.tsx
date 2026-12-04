@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Suspense } from "react";
 import { quickActions, sectors, services, steps, valuePoints, site } from "@/lib/content";
 import { RfqForm } from "@/components/RfqForm";
 import { Reveal } from "@/components/Reveal";
@@ -33,9 +34,9 @@ const sectorIcons = [
 ];
 
 const mobileQuick = [
-  { title: "Request a quote", body: "Send us your list", href: "/#contact" },
-  { title: "Outsource buying", body: "We run your procurement desk", href: "/services#outsourced-procurement" },
-  { title: "Become a supplier", body: "Register your interest", href: "/#contact" },
+  { title: "Request a quote", body: "Send us your list", href: "/?intent=quote#contact" },
+  { title: "Outsource buying", body: "We run your procurement desk", href: "/?intent=outsource#contact" },
+  { title: "Become a supplier", body: "Register your interest", href: "/?intent=supplier#contact" },
 ];
 
 const mobileFeaturedCopy: Record<string, string> = {
@@ -322,7 +323,9 @@ export function HomeRfqSection() {
         <div className="flex flex-col gap-[18px]">
           <h2 className="text-[31px] leading-[1.18]">What do you need to buy?</h2>
           <p>Send the details and we will come back with next steps.</p>
-          <RfqForm variant="mobile" />
+          <Suspense fallback={null}>
+            <RfqForm variant="mobile" />
+          </Suspense>
         </div>
       </div>
 
@@ -350,7 +353,9 @@ export function HomeRfqSection() {
             />
           </div>
           <div className="min-w-0 flex-[1_1_480px] bg-white p-[clamp(28px,4vw,56px)]">
-            <RfqForm />
+            <Suspense fallback={null}>
+              <RfqForm />
+            </Suspense>
           </div>
         </div>
       </div>
